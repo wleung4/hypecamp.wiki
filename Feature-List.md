@@ -1,4 +1,4 @@
-Placeholder is a Hipcamp clone that allows users to list their own private land and space to others for camping as well as book other users' spots for a durational stay.
+Hypecamp is a Hipcamp clone that allows users to list their own private land and space to others for camping as well as book other users' spots for a durational stay.
 
 ## Feature List ## 
 
