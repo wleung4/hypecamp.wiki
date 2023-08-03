@@ -9,21 +9,21 @@ Placeholder is a Hipcamp clone that allows users to list their own private land 
 + Users can test the site using a guest/demo login.
 + Users are required to be logged in to access any bookings or reviews related features.
 
-### 3. Spots (8/14 2 days) ###
+### 3. Spots (8/14, 2 days) ###
 + Users can list camping spots for booking.
 
-### 4. Booking CRUD (8/16 2 days) ###
+### 4. Booking CRUD (8/16, 2 days) ###
 + Users can book camping spots.
 + Users can update camping duration.
 + Users can cancel a camping spot booking.
 
-### 5. Spots Search Google Maps (8/18 3 days) ###
+### 5. Spots Search Google Maps (8/18, 3 days) ###
 + Users can search for nearby camping spots.
 + Users can use the map to see nearby spots.
 
-### 6. Reviews CRUD (8/22 2 days) ###
+### 6. Reviews CRUD (8/22, 2 days) ###
 + Users can add a review for a listed spot.
 + Users can delete a review for a listed spot.
 + Users can edit their review for a listed spot.
 
-### 7. Production Readme (8/24 0.5 day) ### 
+### 7. Production Readme (8/24, 0.5 day) ### 
