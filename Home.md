@@ -1,4 +1,4 @@
-Welcome to the placeholder wiki!
+Welcome to the Hypecamp wiki!
 
 ## Placeholder Design Documents ##
 
