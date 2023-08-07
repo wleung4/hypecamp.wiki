@@ -42,6 +42,7 @@
 | `user_id`       | bigint        | not null, foreign key |
 | `start_date`    | datetime      | not null              |
 | `end_date`      | datetime      | not null              |
+| `price`         | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
@@ -55,6 +56,7 @@
 | `spot_id`       | bigint        | not null, foreign key |
 | `user_id`       | bigint        | not null, foreign key |
 | `date`          | datetime      | not null              |
+| `body`          | text          | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
