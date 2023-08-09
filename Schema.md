@@ -47,9 +47,9 @@
 | `spot_id`       | bigint        | not null, foreign key |
 | `user_id`       | bigint        | not null, foreign key |
 | `num_guests`    | int           | not null              |
+| `price`         | float         | not null              |
 | `start_date`    | datetime      | not null              |
 | `end_date`      | datetime      | not null              |
-| `price`         | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
