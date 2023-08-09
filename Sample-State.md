@@ -83,7 +83,7 @@
 		modal: true/false
 	},
 	errors: {
-		userErrors: ["Invalid Username/Password"]
+		userErrors: ["Invalid Username/Password"],
 		bookingErrors: ["Not enough capacity at this spot"]
 	}
 }
