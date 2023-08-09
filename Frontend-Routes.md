@@ -14,6 +14,6 @@
     + `SpotsIndex`
 + `/spots/:id`
     + `SpotsListing`
-    + `BookingForm`
-    + `Reviews`
+       + `BookingForm`
+       + `Reviews`
         + `ReviewItem`
