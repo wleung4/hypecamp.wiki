@@ -16,4 +16,4 @@
     + `SpotsListing`
          + `BookingForm`
          + `Reviews`
-         + `ReviewItem`
+              + `ReviewItem`
