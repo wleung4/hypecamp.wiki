@@ -22,7 +22,12 @@
 				id: 1,
 				user_id: 1,
 				name: "Crystal Springs Park",
-				address: "123 Fake St, Emerald Hills, CA, 94062",
+				address: "123 Fake St",
+				city: 'Emerald Hills',
+				state: 'California',
+				zip_code: 94062,
+				longitude: -12.123,
+				latitude: 12.123, 
 				capacity: 50,
 				price: 40
 			},
@@ -30,7 +35,12 @@
 				id: 2,
 				user_id: 2,
 				name: "Greenland by the Bay",
-				address: "613 Bay St, Half Moon Bay, CA, 94019",
+				address: "613 Bay St",
+				city: 'Half Moon Bay',
+				state: 'California',
+				zip_code: 94019,
+				longitude: -12.123,
+				latitude: 12.123, 
 				capacity: 20,
 				price: 80
 			}
@@ -61,19 +71,20 @@
 				spot_id: 1,
 				user_id: 2,
 				date: "9/01/2023",
+				rating: 4,
 				body: "Overall great experience. Would recommend"
 			}
-		},
-		session: {
-			currentUserId: 1
-		},
-		ui: {
-			modal: true
-		},
-		errors: {
-			userErrors: ["Invalid Username/Password"],
-			bookingErrors: ["Not enough capacity at this spot"]
 		}
+	}
+	session: {
+		currentUserId: 1
+	},
+	ui: {
+		modal: true/false
+	},
+	errors: {
+		userErrors: ["Invalid Username/Password"]
+		bookingErrors: ["Not enough capacity at this spot"]
 	}
 }
 ```
