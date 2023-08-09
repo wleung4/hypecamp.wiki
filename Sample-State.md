@@ -25,7 +25,7 @@
 				address: "123 Fake St",
 				city: 'Emerald Hills',
 				state: 'California',
-				zip_code: 94062,
+				zipCode: 94062,
 				longitude: -12.123,
 				latitude: 12.123, 
 				capacity: 50,
@@ -33,12 +33,12 @@
 			},
 			2: {
 				id: 2,
-				user_id: 2,
+				userId: 2,
 				name: "Greenland by the Bay",
 				address: "613 Bay St",
 				city: 'Half Moon Bay',
 				state: 'California',
-				zip_code: 94019,
+				zipCode: 94019,
 				longitude: -12.123,
 				latitude: 12.123, 
 				capacity: 20,
@@ -48,28 +48,28 @@
 		bookings: {
 			1: {
 				id: 1,
-				spot_id: 1,
-				user_id: 2,
-				num_guests: 4,
+				spotId: 1,
+				userId: 2,
+				numGuests: 4,
 				price: 2880.00,
-				start_date: "8/11/2023",
-				end_date: "8/29/2023"
+				startDate: "8/11/2023",
+				endDate: "8/29/2023"
 			},
 			2: {
 				id: 2,
-				spot_id: 2,
-				user_id: 1,
-				num_guests: 2,
+				spotId: 2,
+				userId: 1,
+				numGuests: 2,
 				price: 1280.00,
-				start_date: "9/02/2023",
-				end_date: "9/10/2023"
+				startDate: "9/02/2023",
+				endDate: "9/10/2023"
 			}
 		},
 		reviews: {
 			1: {
 				id: 1,
-				spot_id: 1,
-				user_id: 2,
+				spotId: 1,
+				userId: 2,
 				date: "9/01/2023",
 				rating: 4,
 				body: "Overall great experience. Would recommend"
