@@ -27,7 +27,7 @@
 | `city`          | string        | not null                       | 
 | `state`         | string        | not null                       |
 | `country`       | string        | not null                       |
-| `zip_code`      | string        | not null                       | 
+| `zip_code`      | int           | not null                       | 
 | `longitude`     | float         | not null                       |
 | `latitude`      | float         | not null                       | 
 | `capacity`      | int           | not null                       |
