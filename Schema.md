@@ -22,6 +22,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
+| `user_id`       | bigint        | not null, indexed, foreign key |
 | `name`          | string        | not null                       |
 | `address`       | string        | not null                       |
 | `city`          | string        | not null                       | 
@@ -32,7 +33,6 @@
 | `latitude`      | float         | not null                       | 
 | `capacity`      | int           | not null                       |
 | `price`         | float         | not null                       |
-| `user_id`       | bigint        | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
