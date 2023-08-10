@@ -10,7 +10,7 @@ Hypecamp is a Hipcamp clone that allows users to list their own private land and
 + Users are required to be logged in to access any bookings or reviews related features.
 
 ### 3. Spots (8/14, 2 days) ###
-+ Users can list camping spots for booking.
++ Users can see listed camping spots for booking.
 
 ### 4. Booking CRUD (8/16, 2 days) ###
 + Users can book camping spots.
