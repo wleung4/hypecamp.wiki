@@ -57,6 +57,8 @@
 + `user_id` references `users`
 + `belongs_to :spot`
 + `belongs_to :user`
++ `has_many :spot_amenities`
++ `has_many :amenities through: :spot_amenities source: :spot`
 
 ## `reviews` ##
 | **column name** | **data type** | **details**           |
@@ -73,4 +75,25 @@
 + `spot_id` references `spots`
 + `user_id` references `users`
 + `belongs_to :user`
++ `belongs_to :spot`
+
+## spot_amenities ## 
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `spot_id`       | bigint        | not null, indexed, foreign key |
+| `amenities_id`  | bigint        | not null, indexed, foreign key |
+
++ `spot_id` references `spots`
++ `amenities_id` references `amenities`
++ `belongs_to` :spot`
+
+## amenities ## 
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | bigint        | not null, primary key |
+| `name`          | string        | not null              |
+
 + `belongs_to :spot`
