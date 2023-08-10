@@ -20,9 +20,6 @@
 
 + `GET /api/spots` - return all spots
 + `GET /api/spots/:id` - return a spot
-+ `POST /api/spots` - create a spot
-+ `PATCH /api/spots/:id` - edit a spot
-+ `DELETE /api/spots/:id` - remove a existing spot
 
 ### `bookings` ###
 
