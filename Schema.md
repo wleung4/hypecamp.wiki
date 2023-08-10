@@ -87,7 +87,8 @@
 
 + `spot_id` references `spots`
 + `amenities_id` references `amenities`
-+ `belongs_to` :spot`
++ `belongs_to :spot`
++ `belongs_to :amenity`
 
 ## amenities ## 
 
@@ -96,4 +97,5 @@
 | `id`            | bigint        | not null, primary key |
 | `name`          | string        | not null              |
 
-+ `belongs_to :spot`
++ `has_many :spot_amenities`
++ `has_many :spots through: :spot_amenities source: :spot`
