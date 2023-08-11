@@ -3,7 +3,7 @@
 ## Sample State ##
 
 ```javascript
-{
+state :{
 	entities: {
 		users: {
 			1: {
@@ -29,7 +29,8 @@
 				longitude: -12.123,
 				latitude: 12.123, 
 				capacity: 50,
-				price: 40
+				price: 40,
+				images: ['image1Url', 'image2Url', 'image3Url', 'image4Url', 'image5Url'],
 			},
 			2: {
 				id: 2,
@@ -42,7 +43,8 @@
 				longitude: -12.123,
 				latitude: 12.123, 
 				capacity: 20,
-				price: 80
+				price: 80,
+				images: ['image1Url', 'image2Url', 'image3Url', 'image4Url', 'image5Url']
 			}
 		},
 		bookings: {
@@ -73,6 +75,51 @@
 				date: "9/01/2023",
 				rating: 4,
 				body: "Overall great experience. Would recommend"
+			}
+		}
+		spotAmenities: {
+			1: {
+				id: 1,
+				spotId: 1,
+				amenitiesId: 1
+			},
+			2: {
+				id: 2,
+				spotId: 1,
+				amenitiesId: 2
+			},
+			3: {
+				id: 3,
+				spotId: 1,
+				amenitiesId: 4
+			},
+			4: {
+				id: 3,
+				spotId: 2,
+				amenitiesId: 1
+			}
+			5: {
+				id: 4,
+				spotId: 2,
+				amenitiesId: 4
+			}
+		}
+		amenities: {
+			1: {
+				id: 1,
+				name: toilet
+			}
+			2: {
+				id: 2,
+				name: campfire
+			}
+			3: {
+				id: 3,
+				name: picnicTable
+			}
+			4: {
+				id: 4,
+				name: shower
 			}
 		}
 	}
