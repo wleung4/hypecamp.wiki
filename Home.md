@@ -1,6 +1,6 @@
 Welcome to the Hypecamp wiki!
 
-## Placeholder Design Documents ##
+## Hypecamp Design Documents ##
 [Live Link](http://google.com)
 + [Feature List](Feature-List)
 + [Schema](Schema)
