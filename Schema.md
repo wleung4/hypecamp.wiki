@@ -39,6 +39,7 @@
 + `user_id` references `users`
 + `belongs_to :owner, foreign_key: :user_id`
 + `has_many :reviews`
++ `has_many :spot_amenities`
 
 ## `bookings` ##
 | **column name** | **data type** | **details**           |
