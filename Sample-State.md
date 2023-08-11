@@ -3,8 +3,7 @@
 ## Sample State ##
 
 ```javascript
-state :{
-	entities: {
+entities: {
 		users: {
 			1: {
 				id: 1,
