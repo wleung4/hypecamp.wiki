@@ -40,6 +40,7 @@
 + `belongs_to :owner, foreign_key: :user_id`
 + `has_many :reviews`
 + `has_many :spot_amenities`
++ `has_many :amenities through: :spot_amenities source: :spot`
 
 ## `bookings` ##
 | **column name** | **data type** | **details**           |
@@ -58,8 +59,6 @@
 + `user_id` references `users`
 + `belongs_to :spot`
 + `belongs_to :user`
-+ `has_many :spot_amenities`
-+ `has_many :amenities through: :spot_amenities source: :spot`
 
 ## `reviews` ##
 | **column name** | **data type** | **details**           |
