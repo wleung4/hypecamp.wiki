@@ -1,7 +1,7 @@
 Welcome to the Hypecamp wiki!
 
 ## Hypecamp Design Documents ##
-[Live Link](http://google.com)
+[Live Link](https://hypecamp-hbpd.onrender.com/)
 + [Feature List](Feature-List)
 + [Schema](Schema)
 + [Sample State](Sample-State)
